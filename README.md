@@ -4,7 +4,7 @@ Equipo Quillca (Fabián R. Vega y Agustín Somacal). Hackatón Global del Quipu 
 
 *Quillca* es la palabra quechua que se usó para nombrar el libro y la escritura.
 
-Presentación: [`slides.pdf`](slides.pdf). Video de la demo: [`video.mp4`](video.mp4).
+Presentación: [`slides.pdf`](slides.pdf). Video de la demo (1 minuto): [`demo_1min.mp4`](demo_1min.mp4). Presentación completa narrada (7 minutos): [`video.mp4`](video.mp4).
 
 ## Pregunta
 
